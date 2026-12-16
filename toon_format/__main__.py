@@ -5,6 +5,9 @@
 Allows running the package as a module: python -m toon_format
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
 import sys
 
 from .cli import main
